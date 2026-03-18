@@ -18,3 +18,7 @@ ___
 If you wish to support by donating to this project, you can do it via Ko-fi
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P01Q514A)
+
+Join the official community 
+
+[![ko-fi](https://rl4aa.github.io/imgs/discord_logo.png)](https://discord.gg/SkYvZr9DBb)
