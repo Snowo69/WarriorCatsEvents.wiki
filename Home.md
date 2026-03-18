@@ -13,7 +13,7 @@ ___
 Everything that the mod introduces and every detail about it will be available in this wiki.
 ___
 
-![](https://github.com/Snowo69/WarriorCatsEvents/blob/443a60abf39028499b34548f527fe71c9a92e84a/assets/2026-03-14_16.36.53.png)
+![img](https://github.com/Snowo69/WarriorCatsEvents/blob/443a60abf39028499b34548f527fe71c9a92e84a/assets/2026-03-14_16.36.53.png)
 ___
 If you wish to support by donating to this project, you can do it via Ko-fi
 
