@@ -1,1 +1,13 @@
-Welcome to the WarriorCatsEvents wiki!
+
+> # Warrior Cats Events
+___
+
+![Title](https://github.com/Snowo69/WarriorCatsEvents/blob/main/src/main/resources/wce_title.png?raw=true)
+
+**Warrior Cats Events** is a non official mod for Minecraft that promises to turn the vanilla survival experience into a true Warrior Cats experience compatible with both single-player and multi-player experience, for both SMP and Roleplay experiences.
+
+Warrior Cats Events was originally created and developed by **Klyonstar** aka Snowo, Snowstar, Mapple. Later on, the community itself who loved the project decided to lovingly contribute with ideas and assets for this project, until Warrior Cats Events became a project by the community and for the community.
+
+WCE introduces plenty of mechanics, blocks, items, and systems, all mainly focused on inmersion and taking a good care of aesthetics in order to offer a book-loyal experience to anyone.
+___
+Everything that the mod introduces and every detail about it will be available here.
