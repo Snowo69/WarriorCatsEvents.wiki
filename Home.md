@@ -21,4 +21,5 @@ If you wish to support by donating to this project, you can do it via Ko-fi
 
 Join the official community 
 
-[![ko-fi](https://rl4aa.github.io/imgs/discord_logo.png)](https://discord.gg/SkYvZr9DBb)
+[<img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">](https://discord.gg/SkYvZr9DBb)
+
