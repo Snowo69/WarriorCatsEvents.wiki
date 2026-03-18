@@ -10,4 +10,10 @@ Warrior Cats Events was originally created and developed by **Klyonstar** aka Sn
 
 WCE introduces plenty of mechanics, blocks, items, and systems, all mainly focused on inmersion and taking a good care of aesthetics in order to offer a book-loyal experience to anyone.
 ___
-Everything that the mod introduces and every detail about it will be available here.
+Everything that the mod introduces and every detail about it will be available in this wiki.
+___
+
+___
+If you wish to support by donating to this project, you can do it via Ko-fi
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P01Q514A)
