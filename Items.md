@@ -1,52 +1,53 @@
 # Items
+Text
 
 ## Warriors Guide
-Text
+![guide](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/guide.jpg)
 
-## Accesories
-Text
+## Accessories
+![accesories](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/accessories.jpg)
 
 ## Ancient Stick
-Text
+![ancientstick](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/ancientstick.jpg)
 
 ## Kitten
-Text
+![kitten](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/kitten.jpg)
 
 ## Rare Flowers Bouquet
-Text
+![flowerbouquet](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/flowerbouquet.jpg)
 
 ## Strange Shiny Stone
-Text
+![strangestone](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/strangestone.jpg)
 
 ## Animal Tooth
-Text
+![animaltooth](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/animaltooth.jpg)
 
 ## Warrior Nametag and Name Randomizer
-Text
+![warriornametags](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/warriornametags.jpg)
 
 ## Herbs
-Text
+![herbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/herbs.jpg)
 
 ## Traveling Herbs
-Text
+![travelingherbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/travelingherbs.jpg)
 
 ## Dock Poultice
-Text
+![poultice](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/poultice.jpg)
 
 ## Prey
-Text
+![prey](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/prey.jpg)
 
 ## Whiskers
-Text
+![whiskers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/whiskers.jpg)
 
 ## Claws
-Text
+![claws](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/claws.jpg)
 
 ## Fresh-kill and Herbs bundle
-Text
+![freshkillherbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/freshkillherbs.jpg)
 
 ## Feathers
-Text
+![feathers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/feathers.jpg)
 
 ## Body Feathers Accessory
-Text
+![bodyfeathers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/bodyfeathersaccessory.jpg)
