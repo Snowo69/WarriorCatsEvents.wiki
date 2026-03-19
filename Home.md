@@ -17,9 +17,12 @@ ___
 ___
 If you wish to support by donating to this project, you can do it via Ko-fi
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P01Q514A)
+<a href="https://ko-fi.com/P5P01Q514A" target="_blank">
+  <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="ko-fi">
+</a>
 
 Join the official community 
 
-[<img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">](https://discord.gg/SkYvZr9DBb)
-
+<a href="https://discord.gg/SkYvZr9DBb" target="_blank">
+  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+</a>
