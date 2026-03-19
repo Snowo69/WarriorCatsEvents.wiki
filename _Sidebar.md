@@ -2,10 +2,9 @@
 - [Warrior Cats Events](https://github.com/Snowo69/WarriorCatsEvents/wiki#warrior-cats-events)
 
 ## General
-- [Placeholder](url)
-- [Placeholder](url)
-- [Placeholder](url)
-- [Placeholder](url)
+- [Blocks](https://github.com/Snowo69/WarriorCatsEvents/wiki/Blocks)
+- [Items](https://github.com/Snowo69/WarriorCatsEvents/wiki/Items)
+- [Other Mechanics](url)
 
 ## Animals
 - [Squirrel](https://github.com/Snowo69/WarriorCatsEvents/wiki/Animals#squirrel)
