@@ -9,7 +9,7 @@ Text
 ![craftingrock](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/stone_table.jpg)
 
 ## Herbs
-
+![herbblocks](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/herbblocks.jpg)
 
 ## Leaf Door and Trapdoor
 ![leafdoors](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/leaf_doors.jpg)
