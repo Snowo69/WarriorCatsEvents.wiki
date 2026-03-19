@@ -1,53 +1,93 @@
 # Items
 Text
 
-## Warriors Guide
+## Warrior's Guide
 ![guide](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/guide.jpg)
+
+The Warrior's Guide contains all the information you need about everything, including some recipes and important information.
 
 ## Accessories
 ![accesories](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/accessories.jpg)
 
+Accessories are items you can wear or give to your Wild Cats to wear. Some have some protections, some more than others.
+
 ## Feathers
 ![feathers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/feathers.jpg)
+
+Warrior Cats Events includes different types of feather, some obtained from parrots, and some obtained through crafting. These are used to craft the different variants of body feathers accessory.
 
 ## Body Feathers Accessory
 ![bodyfeathers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/bodyfeathersaccessory.jpg)
 
+The body feathers accessory is a cosmetic for you and your cats. It is what the name says, feathers on your body.
+
 ## Whiskers
 ![whiskers](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/whiskers.jpg)
+
+The whiskers are the key item that allows interacting with Wild Cats, claiming nests, and other actions.
 
 ## Claws
 ![claws](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/claws.jpg)
 
+Claws are the most important key item that allows interactions with Wild Cats, carrying kits and other players, using the Crafting Rock, and other actions such as fishing. Claws are also a weapon, work also as a shield, and can break different plants without breaking them. (Except herbs)
+
+Claws wont allow you to break things such as grass and flowers by default. For combat purposes, you must be shifting to collect plants.
+
+Claws wont break, they will take damage and decrease the damage ammount they deal instead. To sharpen your claws, Right-click on logs and it will gradually repair them. 
+
 ## Ancient Stick
 ![ancientstick](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/ancientstick.jpg)
+
+The ancient stick is a crafteable item that allows you to command many cats around at the same time. The ancient stick takes damage depending on how many cats you command, and is not repairable.
 
 ## Herbs
 ![herbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/herbs.jpg)
 
+Herbs are obtained from both breaking herb plants or collecting their resources. Herbs have different effects and are used for many recipes.
+
 ## Prey
 ![prey](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/prey.jpg)
+
+Prey items are food items dropped by their respective animals. Prey items also fill the thirst bar.
 
 ## Traveling Herbs
 ![travelingherbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/travelingherbs.jpg)
 
+Traveling Herbs are made through the Crafting Rock. When consumed, these will give some effects, precisely for traveling and maybe also other purposes.
+
 ## Dock Poultice
 ![poultice](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/poultice.jpg)
 
-## Fresh-kill and Herbs bundle
+Poultice can be obtained from both crafting and preparing them on the Crafting Rock. Poultice is used to heal Wild Cats and players. Medicine cats can make poultice if they have dock leaves in their inventory, and they will use what they have to periodically heal their clanmates around.
+
+## Fresh-kill and Herbs
 ![freshkillherbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/freshkillherbs.jpg)
+
+The Fresh-kill and Herbs bundle is prepared using a Crafting Rock. This item allows you to tame/recruit cats for your clan. Give this to a Wild Cat to recruit them.
 
 ## Rare Flowers Bouquet
 ![flowerbouquet](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/flowerbouquet.jpg)
 
+This item is given to a Wild Cat to take them as a mate. You can only take a cat as a mate if your friendship with them is maxed.
+
 ## Kitten
 ![kitten](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/kitten.jpg)
+
+This item is only obtained when you get a mate. On use, a GUI will appear for you to name your kit, and then, a kit of your own will spawn.
 
 ## Strange Shiny Stone
 ![strangestone](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/strangestone.jpg)
 
+The Strange Shiny Stone is an ingredient used for many important or expensive recipes. This one can't be crafted, and it is obtained from dropping together a diamond and an emerald under the moonlight.
+
 ## Animal Tooth
 ![animaltooth](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/animaltooth.jpg)
 
+Animal Tooth are obtained from drops by killing badgers, wolves, or foxes. These can be used to craft the Animal Teeth, which can then be used to craft one of the armor items.
+
 ## Warrior Nametag and Name Randomizer
 ![warriornametags](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/warriornametags.jpg)
+
+The Warrior Nametag works like a vanilla nametag but only for Wild Cats. The warrior nametag, provided you use the specified format, will properly name a cat with their prefix and suffix, and will include their gender in their name. 
+
+The Warrior Name randomizer is an item that randomizes a name from the list for a cat. It generates a random set of a prefix and a suffix when used on a cat.
