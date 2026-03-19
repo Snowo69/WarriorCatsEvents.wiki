@@ -58,3 +58,7 @@ Text
 
 ## Taking a Mate
 Text
+
+## Clans
+Text
+
