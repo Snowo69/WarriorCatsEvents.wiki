@@ -4,13 +4,18 @@ Text
 
 ## Nests
 ![Nests](https://github.com/Snowo69/WarriorCatsEvents/blob/7e2769db9c526d9290955187a3c19b724489d727/assets/nests.jpg)
+
 ## Crafting Rock
-Text
+![craftingrock](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/stone_table.jpg)
+
 ## Herbs
-Text
+
+
 ## Leaf Door and Trapdoor
-Text
+![leafdoors](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/leaf_doors.jpg)
+
 ## Stone Cleft
-Text
+![stonecleft](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/stone_cleft.jpg)
+
 ## Fresh-kill pile
-Text
+![freshkillpile](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/freshkill_pile.jpg)
