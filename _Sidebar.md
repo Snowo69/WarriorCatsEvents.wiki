@@ -4,7 +4,7 @@
 ## General
 - [Blocks](https://github.com/Snowo69/WarriorCatsEvents/wiki/Blocks)
 - [Items](https://github.com/Snowo69/WarriorCatsEvents/wiki/Items)
-- [Other Mechanics](url)
+- [Other Mechanics](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#other-mechanics)
 
 ## Animals
 - [Wild Cat](https://github.com/Snowo69/WarriorCatsEvents/wiki/Wild-Cat)
