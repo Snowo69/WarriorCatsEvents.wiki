@@ -27,3 +27,7 @@ Text
 
 ## Genetics and Creating a Morph
 Text
+
+# Other Mechanics
+
+## Saving your Morphs and sharing them
