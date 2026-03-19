@@ -5,17 +5,34 @@ Text
 ## Nests
 ![Nests](https://github.com/Snowo69/WarriorCatsEvents/blob/7e2769db9c526d9290955187a3c19b724489d727/assets/nests.jpg)
 
+Nests are a block that works exactly as a bed, but for cats! As long as you are morphed as a cat, you can sleep in them. You can claim nests Right-clicking with your Whiskers. This will make the nest display your morph name when looking at it while shifting. 
+
+You can also assign nests to your Wild Cats when you set their home near a nest. This will make cats adopt that nest as their home. 
+Use lavender petals to clean a nest, this will clear and reset the nest so it can be available for any cat again. Use the ancient stick on a nest to call the assigned Wild Cat. 
+
 ## Crafting Rock
 ![craftingrock](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/stone_table.jpg)
+
+The Crafting Rock works exactly as a vanilla crafting table, so we can get rid of those two-leg crafting tables. The Crafting Rock is also the one for making dedicated recipes such as Fresh-kill and herbs, Poultice, and Traveling herbs. Right-click while shifting with a valid herb ingredient to put it on the rock. When the rock has the requiered ingredients for the recipe, Right-click while shifting with your claws to prepare the recipe.
 
 ## Herbs
 ![herbblocks](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/herbblocks.jpg)
 
+Herbs plants can be found all around the world. When broken, they have a small chance of droping a little plant for you to grow your own herbs. When used bone meal on them, they also have a very small chance of spreading and growing more plants of the same herb. 
+
+Herbs work as the vanilla sweet berry bushes. Right-click on one of them to collect some herbs. These plants also tend to grow very slowly.
+
 ## Leaf Door and Trapdoor
 ![leafdoors](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/leaf_doors.jpg)
+
+These are decorative blocks for inmersion purposes. The Leaf door and Leaf trapdoor can be crafted using leaves. The Trapdoor has three different states when Right-clicked.
 
 ## Stone Cleft
 ![stonecleft](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/stone_cleft.jpg)
 
+The Stone Cleft is a storage block for inmersion purposes.
+
 ## Fresh-kill pile
 ![freshkillpile](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/freshkill_pile.jpg)
+
+The Fresh-kill pile is a storage block for inmersion purposes that will also display the prey they have inside. Wild Cats can deposit fresh-kill from their inventory if they find a Fresh-kill Pile nearby.
