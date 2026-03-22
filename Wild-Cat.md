@@ -48,6 +48,7 @@ You can command a cat to three different modes. They can follow you, wander, or 
 ## Setting Homes
 Setting a home for a cat will allow them to return home whenever you need them to, and will also make them sleep in their nest whenever they want. To do this, interact with them with your Whiskers near a nest to open the menu, and set their home. Their home will be set to the closest nest. You can always change their nests setting a new home for them in a new nest, or remove their home using Lavender petals.
 homes
+
 ![homes](https://github.com/Snowo69/WarriorCatsEvents/blob/abe526d172404d97340316b6a9f39fcf3cb62734/assets/cat_home.jpg)
 
 ## Inventory
