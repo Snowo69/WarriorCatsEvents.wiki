@@ -14,15 +14,27 @@ Clans system allow an organized and dedicate form of having different groups. To
 
 To see the list of commands for clans, you can type `/wce clan ` and the list of commands available will show.
 `adminForceDelete` is only available for players with op permissions. This command allows to delete any clan without requiering any special perms.
-`changeperms` allows you to change the permission level of any member of your clan. Guests will only be in the clan and won't be attacked by Wild Cats. Members will also be able to take cats from other players of their clan, and Admins can manage, change ranks, and permissions of other members of their clan.
+
+`changeperms` allows you to change the permission level of any member of your clan. Guests will only be in the clan and won't be attacked by Wild Cats. 
+
+Members will also be able to take cats from other players of their clan, and Admins can manage, change ranks, and permissions of other members of their clan.
+
 `changerole` is only available for players who can manage their clan. This one allows you to change the role of any player of your clan. This for now is merely for roleplay purposes.
+
 `disband` is only available for the leader of the clan. This one will delete the clan and automatically kick every player from the clan.
+
 `invite` is available for managers. This one is used to invite other players into the clan.
+
 `kick` is available for managers. This one is used to kick any player from the clan.
+
 `leave` is available for anyone, and is used to leave the clan.
+
 `list` is available for anyone, and it displays a list of all the clans existing in the server.
+
 `manage` is available for managers, and is used to display a GUI specifically for managing a clan and its members.
+
 `register` is available for anyone who wants to create and register a clan of their own.
+
 `setnewleader` is only available for the leader of the clan. This command is used to leave the owner role and permissions, and define a new leader for the clan.
 
 ## Fishing
