@@ -25,6 +25,9 @@ Text
 ## Genetics and Creating a Morph
 Text
 
+## Crafting Rock
+Text
+
 # Other Mechanics
 
 ## Saving your Morphs and sharing them
