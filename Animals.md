@@ -40,6 +40,6 @@ To tame a Golden Eagle, there are 2 steps. First, you have to show you are trust
 
 ![tame_eagle](https://github.com/Snowo69/WarriorCatsEvents/blob/f902413c119ee0c7f82dbe45a6eb91951dfbbf6e/assets/eagle_latch.jpg)
 
-When you have tamed an eagle, you will be able to call it anytime you want using the Ancient Stick. And once you have a tamed eagle, you will be able to fly it by Right-clicking with empty hand.
+When you have tamed an eagle, you will be able to call it anytime you want using the Ancient Stick. And once you have a tame eagle, you will be able to fly it by Right-clicking with empty hand.
 
-Eagles won't defend you against other creatures, and they won't attack you even if you hit them.
+Tame eagles won't defend you against other creatures, and they won't attack you even if you hit them.
