@@ -6,6 +6,15 @@ Chat bubbles are displayed over a the morph of a player whenever they send a mes
 
 ![bubbles](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/chat_bubbles.png)
 
+## Emotes
+The emote system allows you to make your character play any emote from the list. To open the menu, use the keybind 'Y' by default, use your mouse wheel to scroll through the list, and press the keybind again to play the emote. Through the emote wheel, you can also morph from player to cat and cat to player whenever you want.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/cbfc9eb590d7a1f78c3139086c694e549bd08f23/assets/emote_wheel.png)
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/cbfc9eb590d7a1f78c3139086c694e549bd08f23/assets/emote_play_1.png)
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/cbfc9eb590d7a1f78c3139086c694e549bd08f23/assets/emote_play_2.png)
+
 ## Thirst
 Warrior Cats Events implements a unique and dedicated thirst system that allows drinking from any source without any extra process, crafting, or anything other mods include. Thirst works quite similar to the vanilla hunger system. If you let your thirst get to zero, you will receive damage until you die.
 
