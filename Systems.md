@@ -15,6 +15,11 @@ The emote system allows you to make your character play any emote from the list.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/cbfc9eb590d7a1f78c3139086c694e549bd08f23/assets/emote_play_2.png)
 
+## Sounds
+The sound menu allows you to select any sound to play. Mostly used for roleplaying purposes.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/d50867c0a4fbace6944d4daa5d541ecab016b523/assets/sound_menu.png)
+
 ## Thirst
 Warrior Cats Events implements a unique and dedicated thirst system that allows drinking from any source without any extra process, crafting, or anything other mods include. Thirst works quite similar to the vanilla hunger system. If you let your thirst get to zero, you will receive damage until you die.
 
