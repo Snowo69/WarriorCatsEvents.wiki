@@ -7,9 +7,6 @@ Text
 ## Thirst
 Text
 
-## Friendship with Wild Cats
-Text
-
 ## Clans
 Text
 
