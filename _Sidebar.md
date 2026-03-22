@@ -18,7 +18,6 @@
 
 - [Chat Bubbles](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#chat-bubbles)
 - [Thirst](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#thirst)
-- [Friendship](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#friendship-with-wild-cats)
 - [Clans](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#clans)
 - [Fishing](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#fishing)
 - [Skills](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#skills)
