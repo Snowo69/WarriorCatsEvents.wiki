@@ -25,7 +25,7 @@
 - [Skills](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#skills)
 - [Leaping](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#leaping)
 - [Sprint Leap](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#sprint-leap)
-- [Morphs](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#genetics-and-creating-a-morph)
+- [Character Customization](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#genetics-and-creating-a-morph)
 - [Crafting Rock](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#crafting-rock)
 
 ##
