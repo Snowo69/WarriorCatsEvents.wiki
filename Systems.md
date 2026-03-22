@@ -11,7 +11,7 @@ Warrior Cats Events implements a unique and dedicated thirst system that allows 
 
 To drink water, use the keybind 'B' by default while looking at a valid source to drink.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/87793e7794d7af167319034e2cc5d5030474485c/assets/drink_water.png)
 
 ## Clans
 Clans system allow an organized and dedicate form of having different groups. To register a clan, you can use the command `/wce clan register` to create a clan with a unique name, color, and symbol. When you create or join a clan, all the Wild Cats you have in range will automatically acquire the data of the clan. For those who are not loaded, they will be put into the clan next time you interact with them in any way.
