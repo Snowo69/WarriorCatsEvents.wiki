@@ -23,3 +23,5 @@ Hostile animals can be found in every biome and most of the time will attack the
 ![badger](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/badger.jpg)
 
 The badger, with powerful and long claws, can take down multiple cats on it's own. These are quite slow, but are very strong and deal a decent damage ammount. It is suggested that these are avoided unless having a proper equipment.
+
+## Golden Eagle
