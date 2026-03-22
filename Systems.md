@@ -4,7 +4,7 @@ Text
 ## Chat Bubbles
 Chat bubbles are displayed over a the morph of a player whenever they send a message in chat. This is in order to make it easier to tell who is who when playing in multiplayer. Chat bubbles can be disabled and configured so you can decide wether to see your own or other people's chat bubbles.
 
-![]()
+![bubbles](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/chat_bubbles.png)
 
 ## Thirst
 Warrior Cats Events implements a unique and dedicated thirst system that allows drinking from any source without any extra process, crafting, or anything other mods include. Thirst works quite similar to the vanilla hunger system. If you let your thirst get to zero, you will receive damage until you die.
@@ -16,17 +16,17 @@ To drink water, use the keybind 'B' by default while looking at a valid source t
 ## Clans
 Clans system allow an organized and dedicate form of having different groups. To register a clan, you can use the command `/wce clan register` to create a clan with a unique name, color, and symbol. When you create or join a clan, all the Wild Cats you have in range will automatically acquire the data of the clan. For those who are not loaded, they will be put into the clan next time you interact with them in any way.
 
-![]()
+![register](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_register.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_list.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_specific_1.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_specific_2.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_specific_3.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_manage.png)
 
 To see the list of commands for clans, you can type `/wce clan ` and the list of commands available will show.
 `adminForceDelete` is only available for players with op permissions. This command allows to delete any clan without requiering any special perms.
@@ -56,59 +56,59 @@ Members will also be able to take cats from other players of their clan, and Adm
 ## Fishing
 Fishing allows you to obtain food wherever you are as long as you have a valid source nearby. To fish, Shift + Right-click with your claws nearby a valid water source such as a lake or river.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/fishing.png)
 
 ## Skills
 The Skill Tree offers a form or progression with unlockable abilities and perks. The weight and strenghts of these and the Skill Tree itself is fully configurable through server config. 
 
 To access the skill tree, use the button found in your inventory.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/skill_tree_access.png)
 
 Each skill is unlocked through Experience points.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/skill_tree_menu.png)
 
 ## Leaping
 Leaping allows you to jump high heights. Leaping is unlocked by default and can be upgraded through the Jump skill. 
 Leaping also allows you to pounce on every entity and damage them. The damage can be increased through the Jump skill and Claws skill.
 Leaping can be disabled through the client config.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/leap_charge.jpg)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/leap.png)
 
 ## Sprint leap
 The sprint leap allows a more dynamic and fun way to move. This skill is unlocked when level 8 of speed skill is reached.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/sprint_leap.png)
 
 The sprint leap will start to charge once you've been sprinting for a while. A counter will appear on your screen, and when this counter comes close to its limit and the bar lights up, you will be able to leap without having to sneak and charge your leap.
 
 Sprint leap also allows you to climb blocks of up to 1.2 blocks height without needing to jump. This ability is unlocked by having speed skill level 9 or above
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/sprint_leap_leap.png)
 
 ## Genetics and Creating a Morph
 The genetics system Wild Cats introduce also allows you to fully create and customize your own character.
 
 The first time you join a world, you will be able to create your own custom character.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/info_setup.png)
 
 You can choose to create your own, or to use any of the 50 preset variants already implemented.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/create_preset.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/create_custom_morph.png)
 
 ## Crafting Rock
 The crafting rock not only works as a vanilla crafting table, but is also the key block for preparing certain recipes.
 To put ingredients on a Crafting Rock, Shift + Right-Click on the rock with the item in your hand. To prepare the recipe, do the same but with your claws, and your recipe will mix and created.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/crafting_rock.png)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/crafting_rock_prepare.png)
 
 All the recipes available you can find them in the Warrior's Guide.
 
@@ -118,8 +118,12 @@ All the recipes available you can find them in the Warrior's Guide.
 
 When you have created a morph, you can save it through the 'Saved Morphs' menu. This menu allows you to both Save and Load any morph. You can also share your morphs with other players in chat using the 'Send to Chat' button once you have selected a morph in the 'load' menu.
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/save_morph.jpg)
 
-![]()
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/save_morph_save.jpg)
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/save_morph_load.jpg)
 
 Your morphs are stored in a JSON file in your instance of Minecraft. If you want to keep your morphs through instances, make sure you also copy this file. The file is located in `<instance>/config/warriorcats_events/morphs.json`. A link to the file is displayed every time you share a morph in chat.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/save_morph_share.jpg)
