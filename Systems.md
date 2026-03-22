@@ -2,7 +2,7 @@
 Text
 
 ## Chat Bubbles
-Chat bubbles are displayed over a the morph of a player whenever they send a message in chat. This is in order to make it easier to tell who is who when playing in multiplayer. Chat bubbles can be disabled and configured so you can decide wether to see your own or other people's chat bubbles.
+Chat bubbles are displayed over the morph of a player whenever they send a message in chat. This is in order to make it easier to tell who is who when playing in multiplayer. Chat bubbles can be disabled and configured so you can decide wether to see your own or other people's chat bubbles.
 
 ![bubbles](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/chat_bubbles.png)
 
