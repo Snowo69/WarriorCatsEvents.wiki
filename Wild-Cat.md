@@ -43,6 +43,8 @@ You can use Catmint to bring together two cats. When a she-cat has a tom-cat as 
 ## Changing Names
 To change a cat's name, you can use either a Name Randomizer, or a Warrior Nametag. To use a Warrior Nametag, it is recommended you follow the format provided for it to work and display correctly.
 
+___ 
+
 # Mechanics
 
 ## Medicine Cats
