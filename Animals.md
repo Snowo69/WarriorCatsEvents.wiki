@@ -25,3 +25,21 @@ Hostile animals can be found in every biome and most of the time will attack the
 The badger, with powerful and long claws, can take down multiple cats on it's own. These are quite slow, but are very strong and deal a decent damage ammount. It is suggested that these are avoided unless having a proper equipment.
 
 ## Golden Eagle
+
+![eagle](https://github.com/Snowo69/WarriorCatsEvents/blob/f902413c119ee0c7f82dbe45a6eb91951dfbbf6e/assets/eagle.png)
+
+Golden Eagles can be found in every biome, they are a great source of food, and they can sometimes be flying or on ground. 
+
+Eagles are dangerous animals that will attack cats and players most of the time. Their attack strategy is to fly around circling their target, and when they are ready, they will dive down and grab their target, taking them high and them droping it to kill it.
+
+![eaglelatch](https://github.com/Snowo69/WarriorCatsEvents/blob/f902413c119ee0c7f82dbe45a6eb91951dfbbf6e/assets/eagle_latch.jpg)
+
+Eagles are very rarely friendly. If you find an eagle that doesn't seem to want to attack you, then it means you have found a friendly and tameable eagle.
+
+To tame a Golden Eagle, there are 2 steps. First, you have to show you are trustworthy, and you can show this by sneaking nearby the eagle until the eagle starts to trust you. After that, you can offer it some Shredded Meat to finally befriend them.
+
+![tame_eagle](https://github.com/Snowo69/WarriorCatsEvents/blob/f902413c119ee0c7f82dbe45a6eb91951dfbbf6e/assets/eagle_latch.jpg)
+
+When you have tamed an eagle, you will be able to call it anytime you want using the Ancient Stick. And once you have a tamed eagle, you will be able to fly it.
+
+Eagles won't defend you against other creatures, and they won't attack you even if you hit them.
