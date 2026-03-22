@@ -43,3 +43,5 @@ To tame a Golden Eagle, there are 2 steps. First, you have to show you are trust
 When you have tamed an eagle, you will be able to call it anytime you want using the Ancient Stick. And once you have a tame eagle, you will be able to fly it by Right-clicking with empty hand.
 
 Tame eagles won't defend you against other creatures, and they won't attack you even if you hit them.
+
+Tame eagles will stay circling around where you left them last time you unmounted.
