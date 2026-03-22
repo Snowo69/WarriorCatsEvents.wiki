@@ -30,7 +30,7 @@ The badger, with powerful and long claws, can take down multiple cats on it's ow
 
 Golden Eagles can be found in every biome, they are a great source of food, and they can sometimes be flying or on ground. 
 
-Eagles are dangerous animals that will attack cats and players most of the time. Their attack strategy is to fly around circling their target, and when they are ready, they will dive down and grab their target, taking them high and them droping it to kill it.
+Eagles are dangerous animals that will attack cats and players most of the time. Their attack strategy is to fly around circling their target, and when they are ready, they will dive down and grab their target, taking them high and then droping it to kill it. You will have to unlatch from the eagle to have a chance to survive.
 
 ![eaglelatch](https://github.com/Snowo69/WarriorCatsEvents/blob/f902413c119ee0c7f82dbe45a6eb91951dfbbf6e/assets/eagle_latch.jpg)
 
