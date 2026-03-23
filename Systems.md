@@ -141,3 +141,9 @@ When you have created a morph, you can save it through the 'Saved Morphs' menu. 
 Your morphs are stored in a JSON file in your instance of Minecraft. If you want to keep your morphs through instances, make sure you also copy this file. The file is located in `<instance>/config/warriorcats_events/morphs.json`. A link to the file is displayed every time you share a morph in chat.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/save_morph_share.jpg)
+
+## Carrying kits and players
+
+To carry kits, use Right-click on a kit to carry. For players, you will Shift + Right-click to send a request to carry.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/6308c6ef2907afc42c7838d583f1eadc088b8efc/assets/carry_kit.png)
