@@ -18,7 +18,6 @@
 
 - [Chat Bubbles](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#chat-bubbles)
 - [Emote System](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#emotes)
-- [Playing Sounds](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#sounds)
 - [Thirst](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#thirst)
 - [Clans](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#clans)
 - [Fishing](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#fishing)
