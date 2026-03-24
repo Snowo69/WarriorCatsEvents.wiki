@@ -147,3 +147,10 @@ Your morphs are stored in a JSON file in your instance of Minecraft. If you want
 To carry kits, use Right-click on a kit to carry. For players, you will Shift + Right-click to send a request to carry.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/6308c6ef2907afc42c7838d583f1eadc088b8efc/assets/carry_kit.png)
+
+## Footprints
+
+Footprints are only visible through the Sharp Nose effect. Obtain this effect through the shape ability provided by woodwalkers.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/14e1f17a88855fc151fea9429fb9a76acdf940db/assets/footprints.png)
+
