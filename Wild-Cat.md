@@ -26,7 +26,7 @@ ___
 # Interaction
 
 ## Displaying Information
-Use your whiskers to display all of a cat's information. This will include their personality, mood, your friendship level with them, their mate, time until kits if they are expecting, and much more. Through the menu, you can also command and interact with them.
+Use your whiskers to display all of a cat's information. This will include their personality, mood, your friendship level with them, their mate, time until kits if they are expecting, and much more. Through the menu, you can also command and interact with them. To see their info use Right-click with your whiskers.
 
 ![info](https://github.com/Snowo69/WarriorCatsEvents/blob/abe526d172404d97340316b6a9f39fcf3cb62734/assets/cat_info.png)
 
@@ -52,7 +52,7 @@ homes
 ![homes](https://github.com/Snowo69/WarriorCatsEvents/blob/abe526d172404d97340316b6a9f39fcf3cb62734/assets/cat_home.jpg)
 
 ## Inventory
-Each cat has a unique inventory for them to wear different pieces of armor or accessories, or for them to carry items. To access a cat's inventory, Shift + Right-click on them with your whiskers.
+Each cat has a unique inventory for them to wear different pieces of armor or accessories, or for them to carry items. To access a cat's inventory, Shift + Right-click on them with your claws.
 
 ![inventory](https://github.com/Snowo69/WarriorCatsEvents/blob/abe526d172404d97340316b6a9f39fcf3cb62734/assets/cat_inventory.jpg)
 
