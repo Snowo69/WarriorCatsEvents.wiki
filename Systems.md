@@ -25,6 +25,8 @@ To drink water, use the keybind 'B' by default while looking at a valid source t
 ## Clans
 Clans system allow an organized and dedicate form of having different groups. To register a clan, you can use the command `/wce clan register` to create a clan with a unique name, color, and symbol. When you create or join a clan, all the Wild Cats you have in range will automatically acquire the data of the clan. For those who are not loaded, they will be put into the clan next time you interact with them in any way.
 
+All assets for clan symbols were obtained from the official Clangen source code and are under CC BY-NC 4.0 license. Credit for these assets belong to Clangen and their devs. [Clangen](https://clangen.io/), [License](https://creativecommons.org/licenses/by-nc/4.0/)
+
 ![register](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_register.png)
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/clan_list.png)
