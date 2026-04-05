@@ -123,6 +123,31 @@ To put ingredients on a Crafting Rock, Shift + Right-Click on the rock with the 
 
 All the recipes available you can find them in the Warrior's Guide.
 
+## Territory and patrols
+Territories are only claimable when you have already registered a clan through `/wce clan register`. You can claim and unclaim territory through the Manage clan screen for a cost of XP. 
+
+![claim_unclaim](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/manage_claim.png)
+
+When a territory is claimed, a Tree Stump block will be set. A territory can only be claimed if there's a valid position for this block, both on ground and an empty block. The Tree Stump will allow you to reclaim territory by shifting around this block. The Tree Stump cannot be destroyed and will only be removed when the territory is unclaimed or when the clan is disbanded.
+
+![tree_stump](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/tree_stump.png)
+
+If you are in a clan territory, it will be displayed on your screen. This can be disabled through the client config. You can access a map of the territories around you through the button available on the Clan list screen using `/wce clan list`
+
+![hud_territory](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/territory_hud.png)
+
+![gui_map](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/territory_map.png)
+
+By default, territories are protected from other players breaking or placing blocks and opening containers, this can be disabled and configured through the world config. 
+
+Territories with a percentage above **35%** will be able to spawn prey and a low chance of spawning enemy animals. This allows you to hunt in your territory but at the cost of possibly having threats around.
+
+Patrols can be managed when interacting with a deputy using Right-click on a deputy with your whiskers. Only cats that will show available for patrols are cats that have a valid home set, are Warriors or Apprentices, and have health above 50%. You can choose any cats you want and any territory you want in an area of 7 chunks. You can send either Hunting patrols or Border patrols.
+
+![patrol_screen](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/patrol_screen.png)
+
+Make sure the territory of your clan is appropiate for your warriors. Avoid having caves, cliffs, deep rivers, and other obstacles nearby, otherwise your warriors might get stuck, lost, or even die. Patrols are dangerous, not only because of the terrain, but also because of the threats that might be found in the path. Keep this in mind and don't send cats on patrols alone!
+
 # Other Mechanics
 
 ## Saving your Morphs and sharing them
@@ -155,4 +180,10 @@ Footprints are only visible through the Sharp Nose effect. Obtain this effect th
 The sound menu allows you to select any sound to play. Mostly used for roleplaying purposes.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/d50867c0a4fbace6944d4daa5d541ecab016b523/assets/sound_menu.png)
+
+## Makeshift nests
+Using your claws, you can Right-click on the ground while being under a tree to _gather the fallen leaves_ around and make a makeshift nest! These nests will break after being used. Useful for long journeys!
+
+![make_nest](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/makeshift_nest.png)
+
 
