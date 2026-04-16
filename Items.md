@@ -92,14 +92,17 @@ The Warrior Nametag works like a vanilla nametag but only for Wild Cats. The war
 The Warrior Name randomizer is an item that randomizes a name from the list for a cat. It generates a random set of a prefix and a suffix when used on a cat.
 
 ## Moss Balls
-![moss_balls]()
+![moss_balls](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/moss_balls.png)
 
 Moss Balls are crafted by putting a Moss Block on the Crafting Rock. You can fill Moss Balls with water and drink from them at any time, for this you can either throw them in water or Right-Click any source with a Moss Ball in hand.
 
 Kits love to play with Moss Balls. Throwing one nearby a kit that feels happy or calm, will make them chase and hit the ball around. Maybe you can even play with them!
 
-![kit_playing]()
+![kit_playing](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/kit_playing.png)
 
 To pick up a thrown moss ball, you just need to Right-click it.
 
+## Animal Skulls
+![skulls]()
 
+Skulls are obtained from animals. You can get a Squirrel Skull from squirrels, Badger Skull from badgers, and Golden Eagle Skull from golden eagles. You can place these on top of a bone pile for decorative purposes.
