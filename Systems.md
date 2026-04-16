@@ -186,4 +186,16 @@ Using your claws, you can Right-click on the ground while being under a tree to 
 
 ![make_nest](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/makeshift_nest.png)
 
+## Players as mates
+You can take a player as a mate the same way you would do with a cat. Offer them a Flowers Bouquet to request, and if they accept, you might be able to bring kits to life together through the info menu opened by Right-clicking them with your whiskers.
 
+Additionally, you can use `/wce mate divorce` to divorce from any player or cat.
+
+![player_menu]()
+
+## Spawning custom cats
+To spawn a custom cat, you can use `/wce summon` to summon a Wild Cat with the genes you want. Available for creative mode and players with op permission.
+
+![summon]()
+
+![summoned]()
