@@ -1,5 +1,4 @@
 # Items
-Text
 
 ## Warrior's Guide
 ![guide](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/guide.jpg)
