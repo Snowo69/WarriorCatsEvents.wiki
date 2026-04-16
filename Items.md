@@ -103,6 +103,6 @@ Kits love to play with Moss Balls. Throwing one nearby a kit that feels happy or
 To pick up a thrown moss ball, you just need to Right-click it.
 
 ## Animal Skulls
-![skulls](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/skulls.png)
+![skulls](https://github.com/Snowo69/WarriorCatsEvents/blob/a9acccf29dbf6a2405973efbdb957af49752981e/assets/skulls.png)
 
 Skulls are obtained from animals. You can get a Squirrel Skull from squirrels, Badger Skull from badgers, and Golden Eagle Skull from golden eagles. You can place these on top of a bone pile for decorative purposes.
