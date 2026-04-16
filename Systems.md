@@ -113,6 +113,10 @@ You can choose to create your own, or to use any of the 50 preset variants alrea
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/create_custom_morph.png)
 
+Additionally, you can make your character have different poses to better match their personality! Use `/wce info morphPose` to access this menu.
+
+![poses]()
+
 ## Crafting Rock
 The crafting rock not only works as a vanilla crafting table, but is also the key block for preparing certain recipes.
 To put ingredients on a Crafting Rock, Shift + Right-Click on the rock with the item in your hand. To prepare the recipe, do the same but with your claws, and your recipe will mix and created.
