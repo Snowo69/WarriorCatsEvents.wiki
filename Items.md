@@ -90,3 +90,7 @@ Animal Tooth are obtained from drops by killing badgers, wolves, or foxes. These
 The Warrior Nametag works like a vanilla nametag but only for Wild Cats. The warrior nametag, provided you use the specified format, will properly name a cat with their prefix and suffix, and will include their gender in their name. 
 
 The Warrior Name randomizer is an item that randomizes a name from the list for a cat. It generates a random set of a prefix and a suffix when used on a cat.
+
+## Moss Balls
+![]()
+
