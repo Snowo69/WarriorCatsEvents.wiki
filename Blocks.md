@@ -36,3 +36,13 @@ The Stone Cleft is a storage block for inmersion purposes.
 ![freshkillpile](https://github.com/Snowo69/WarriorCatsEvents/blob/269cc928153510487e21ec94b29e4ee262ab67de/assets/freshkill_pile.jpg)
 
 The Fresh-kill pile is a storage block for inmersion purposes that will also display the prey they have inside. Wild Cats can deposit fresh-kill from their inventory if they find a Fresh-kill Pile nearby.
+
+## Pebbles
+![pebbles]()
+
+A decorative block found around the world.
+
+## Prey Bones
+![bones]()
+
+A decorative block you can make by placing bones. Place a skull on a bone pile to add it to the pile.
