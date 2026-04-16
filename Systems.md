@@ -115,7 +115,7 @@ You can choose to create your own, or to use any of the 50 preset variants alrea
 
 Additionally, you can make your character have different poses to better match their personality! Use `/wce info morphPose` to access this menu.
 
-![poses]()
+![poses](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/poses.png)
 
 ## Crafting Rock
 The crafting rock not only works as a vanilla crafting table, but is also the key block for preparing certain recipes.
@@ -200,6 +200,6 @@ Additionally, you can use `/wce mate divorce` to divorce from any player or cat.
 ## Spawning custom cats
 To spawn a custom cat, you can use `/wce summon` to summon a Wild Cat with the genes you want. Available for creative mode and players with op permission.
 
-![summon]()
+![summon](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/summon_cat.png)
 
-![summoned]()
+![summoned](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/summoned_cat.png)
