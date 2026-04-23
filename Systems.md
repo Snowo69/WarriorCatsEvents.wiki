@@ -128,11 +128,11 @@ To put ingredients on a Crafting Rock, Shift + Right-Click on the rock with the 
 All the recipes available you can find them in the Warrior's Guide.
 
 ## Territory and patrols
-Territories are only claimable when you have already registered a clan through `/wce clan register`. You can claim and unclaim territory through the Manage clan screen for a cost of XP. 
+Territories are only claimable when you have already registered a clan through `/wce clan register`. You can claim and unclaim territory through the Manage clan screen for a cost of XP, accessed through `/wce clan manage` 
 
 ![claim_unclaim](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/manage_claim.png)
 
-When a territory is claimed, a Tree Stump block will be set. A territory can only be claimed if there's a valid position for this block, both on ground and an empty block. The Tree Stump will allow you to reclaim territory by shifting around this block. The Tree Stump cannot be destroyed and will only be removed when the territory is unclaimed or when the clan is disbanded.
+When a territory is claimed, a Tree Stump block will appear. A territory can only be claimed if there's a valid position for this block, both on ground and an empty block. The Tree Stump will allow you to reclaim territory by shifting around this block. The Tree Stump cannot be destroyed and will only be removed when the territory is unclaimed or when the clan is disbanded.
 
 ![tree_stump](https://github.com/Snowo69/WarriorCatsEvents/blob/10463b668fc7d5f1547786aec3f24d5d20cae421/assets/tree_stump.png)
 
