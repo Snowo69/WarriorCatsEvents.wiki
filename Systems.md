@@ -88,11 +88,13 @@ Climbing allows you to climb a wide ammount of different blocks! (but not all)
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb1.png)
 
-You can only climb for a certain ammount of time depending on the surface. Eventually, you will lose your grip and fall. Climbing wont only be climbing, is also about technique!
+You can only climb for a certain ammount of time depending on the surface. Eventually, you will lose your grip and fall. Climbing wont _just be climbing_, is also about technique!
 
 Additionally, climbing will consume your hunger and will have an exhaustion level. When you have climbed for too long, you will notice you start to lose your grip more often, until you can't climb at all. Make sure to take breaks between climbing walls!
 
 But don't you worry, a bar will show you and notify you when you are too tired to keep climbing.
+
+You can jump (press Space bar) while you are climbing to impulse yourself in the opposite direction you are looking.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb2.png)
 
