@@ -22,6 +22,7 @@
 - [Clans](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#clans)
 - [Fishing](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#fishing)
 - [Skills](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#skills)
+- [Climbing](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#climbing)
 - [Leaping](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#leaping)
 - [Sprint Leap](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#sprint-leap)
 - [Character Customization](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#genetics-and-creating-a-morph)
