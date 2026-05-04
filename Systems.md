@@ -221,3 +221,10 @@ To spawn a custom cat, you can use `/wce summon` to summon a Wild Cat with the g
 ![summon](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/summon_cat.png)
 
 ![summoned](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/summoned_cat.png)
+
+## Character bios and custom gender
+You can access your character profile using `/wce info profile`.
+
+From this menu, you can setup your own bio for your character, and even set a custom gender if you need it!
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/cat_profile.png)
