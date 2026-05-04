@@ -94,7 +94,7 @@ Additionally, climbing will consume your hunger and will have an exhaustion leve
 
 But don't you worry, a bar will show you and notify you when you are too tired to keep climbing.
 
-You can jump (press Space bar) while you are climbing to impulse yourself in the opposite direction you are looking.
+You can also jump (press Space bar) while you are climbing to impulse yourself in the opposite direction you are looking.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb2.png)
 
