@@ -80,6 +80,22 @@ Each skill is unlocked through Experience points.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/skill_tree_menu.png)
 
+## Climbing
+As part of the skill tree, WCE has its very own climbing system!
+You are able to unlock the climb skill once you have maxed the speed and jump skill.
+
+Climbing allows you to climb a wide ammount of different blocks! (but not all)
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb1.png)
+
+You can only climb for a certain ammount of time depending on the surface. Eventually, you will lose your grip and fall. Climbing wont only be climbing, is also about technique!
+
+Additionally, climbing will consume your hunger and will have an exhaustion level. When you have climbed for too long, you will notice you start to lose your grip more often, until you can't climb at all. Make sure to take breaks between climbing walls!
+
+But don't you worry, a bar will show you and notify you when you are too tired to keep climbing.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb2.png)
+
 ## Leaping
 Leaping allows you to jump high heights. Leaping is unlocked by default and can be upgraded through the Jump skill. 
 Leaping also allows you to pounce on every entity and damage them. The damage can be increased through the Jump skill and Claws skill.
