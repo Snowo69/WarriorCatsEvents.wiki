@@ -99,7 +99,7 @@ You can also jump (press Space bar) while you are climbing to impulse yourself i
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/climb2.png)
 
 ## Leaping
-Leaping allows you to jump high heights. Leaping is unlocked by default and can be upgraded through the Jump skill. 
+Leaping allows you to jump huge heights. Leaping is unlocked by default and can be upgraded through the Jump skill. 
 Leaping also allows you to pounce on every entity and damage them. The damage can be increased through the Jump skill and Claws skill.
 Leaping can be disabled through the client config.
 
