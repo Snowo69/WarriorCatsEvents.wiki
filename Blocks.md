@@ -46,3 +46,12 @@ A decorative block found around the world.
 ![bones](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/bones.png)
 
 A decorative block you can make by placing bones. Place a skull on a bone pile to add it to the pile.
+
+## Kittypet Bowls
+![bowls](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/kittypet_bowls.png)
+
+Kittypet Bowls are a block that can be placed and filled with either food or water.
+
+Players morphed as cats can eat and drink from Kittypet Bowls by Right-Clicking on them.
+
+A Kittypet Bowl can be refilled with any meat to fill it with food, and with either a Water Bucket or Water Bottles to fill it with water.
