@@ -28,5 +28,6 @@
 - [Character Customization](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#genetics-and-creating-a-morph)
 - [Crafting Rock](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#crafting-rock)
 - [Territory and Patrols](https://github.com/Snowo69/WarriorCatsEvents/wiki/Systems#territory-and-patrols)
+- [Diseases]()
 
 ##
