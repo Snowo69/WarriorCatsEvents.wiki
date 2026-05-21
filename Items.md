@@ -42,7 +42,19 @@ The ancient stick is a crafteable item that allows you to command many cats arou
 ## Herbs
 ![herbs](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/herbs.jpg)
 
-Herbs are obtained from both breaking herb plants or collecting their resources. Herbs have different effects and are used for many recipes.
+Herbs are obtained from both breaking herb plants or collecting their resources. Herbs have different effects, are used to heal diseases and other health conditions, and are used for many recipes.
+The herbs included in WCE are:
+* Dock
+* Sorrel
+* Burnet
+* Chamomile
+* Daisy
+* Catmint
+* Deathberries
+* Yarrow
+* Feverfew
+* Juniper
+* Comfrey
 
 ## Prey
 ![prey](https://github.com/Snowo69/WarriorCatsEvents/blob/d7d62b58654c129bdfdbf0d25fab053c53db3af8/assets/prey.jpg)
