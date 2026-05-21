@@ -251,3 +251,8 @@ You can access your character profile using `/wce info profile`.
 From this menu, you can setup your own bio for your character, and even set a custom gender if you need it!
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/57b431a60da55596dc567669b2d1b01f93d3f5e6/assets/cat_profile.png)
+
+## Collecting cobweb
+Cobweb can be collected by Right-Clicking a Cobweb block with a stick. This will break the block and give you a Cobweb On A Stick item, which can be used for recipes.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/5e685eb2ff0e2de092282977bceacfc0d579b3b0/assets/cobweb_stick.png)
