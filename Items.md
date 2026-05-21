@@ -120,3 +120,12 @@ To pick up a thrown moss ball, you just need to Right-click it.
 ![skulls](https://github.com/Snowo69/WarriorCatsEvents/blob/a9acccf29dbf6a2405973efbdb957af49752981e/assets/skulls.png)
 
 Skulls are obtained from animals. You can get a Squirrel Skull from squirrels, Badger Skull from badgers, and Golden Eagle Skull from golden eagles. You can place these on top of a bone pile for decorative purposes.
+
+## Suspicious Prey
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/99e76f3ba54ec204def6ecdf1305905460d92ef8/assets/sus_prey.png)
+
+Suspicious prey is essentially prey stuffed with Deathberries. This prey looks similar to the normal prey, but has a slightly different texture. Suspicious prey can be made on a Crafting Rock using any prey or meat from WCE, and Deathberries.
+
+Suspicious prey can be detected when holding shift while hovering the prey item in your inventory.
+
+Consuming suspicious prey will result in the same effect as eating Deathberries.
