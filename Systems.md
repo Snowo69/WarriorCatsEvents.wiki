@@ -176,7 +176,12 @@ Sickness and health conditions add a brand new level of challenge to the game. S
 Some conditions are lethal, some will be a huge disability instead. Either way, it is important to treat them and keep the clans healthy.
 
 While in creative mod or as a server OP, you have access to the `/wce disease ` commands.
-You can view the health status of a player or Wild Cat in their profile screen, accessed by Right-Clicking them with the Whiskers item.
+
+You can view the health state of a player or Wild Cat in their profile screen, accessed by Right-Clicking them with the Whiskers item.
+
+You can view your own health state using `/wce info profile`.
+
+An overlay will be displayed on the bottom left corner of the screen with the list of sickness and conditions you have, and their current state.
 
 | Disease Type           |   | Description                                                                                                                                                                                                                 | Treatment                                                                                               |
 |------------------------|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
