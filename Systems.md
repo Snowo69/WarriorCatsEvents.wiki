@@ -170,6 +170,9 @@ Patrols can be managed when interacting with a deputy using Right-click on a dep
 
 Make sure the territory of your clan is appropiate for your warriors. Avoid having caves, cliffs, deep rivers, and other obstacles nearby, otherwise your warriors might get stuck, lost, or even die. Patrols are dangerous, not only because of the terrain, but also because of the threats that might be found in the path. Keep this in mind and don't send cats on patrols alone!
 
+## Diseases and health conditions
+Text
+
 # Other Mechanics
 
 ## Saving your Morphs and sharing them
