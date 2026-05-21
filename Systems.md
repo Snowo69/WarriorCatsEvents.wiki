@@ -170,8 +170,13 @@ Patrols can be managed when interacting with a deputy using Right-click on a dep
 
 Make sure the territory of your clan is appropiate for your warriors. Avoid having caves, cliffs, deep rivers, and other obstacles nearby, otherwise your warriors might get stuck, lost, or even die. Patrols are dangerous, not only because of the terrain, but also because of the threats that might be found in the path. Keep this in mind and don't send cats on patrols alone!
 
-## Diseases and health conditions
-Text
+## Sickness and health conditions
+Sickness and health conditions add a brand new level of challenge to the game. Sickness and health conditions can be obtained in many different ways, some will be obtained from the presence of other conditions.
+
+Some conditions are lethal, some will be a huge disability instead. Either way, it is important to treat them and keep the clans healthy.
+
+While in creative mod or as a server OP, you have access to the `/wce disease ` commands.
+You can view the health status of a player or Wild Cat in their profile screen, accessed by Right-Clicking them with the Whiskers item.
 
 | Disease Type           |   | Description                                                                                                                                                                                                                 | Treatment                                                                                               |
 |------------------------|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
