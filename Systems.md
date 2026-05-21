@@ -1,5 +1,4 @@
 # Systems
-Text
 
 ## Chat Bubbles
 Chat bubbles are displayed over the morph of a player whenever they send a message in chat. This is in order to make it easier to tell who is who when playing in multiplayer. Chat bubbles can be disabled and configured so you can decide whether or not to see your own or other people's chat bubbles.
