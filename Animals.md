@@ -45,3 +45,27 @@ When you have tamed an eagle, you will be able to call it anytime you want using
 Tame eagles won't defend you against other creatures, and they won't attack you even if you hit them.
 
 Tame eagles will stay circling around where you left them last time you unmounted.
+
+## Lizard
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizards.png)
+
+Lizards are very small, cute, and harmless creatures that can be found around the world. Not only they are a quite rare and pretty animal, but they are also tamable using spider eyes!
+
+But beware of hurting them, they might lose their tails!
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_no_tail.png)
+
+Once you have tamed a lizard, you can carry them on top of your head.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_on_head.png)
+
+Tamed lizards can be bred using spider eyes, and will lay eggs in a dark spot once they have found a mate!
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_eggs.png)
+
+Tamed lizards are also extremely helpful, since they can dig up valuable items for you.
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_dig.png)
+
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_item.png)
