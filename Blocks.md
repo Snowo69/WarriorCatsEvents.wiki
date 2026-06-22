@@ -55,3 +55,18 @@ Kittypet Bowls are a block that can be placed and filled with either food or wat
 Players morphed as cats can eat and drink from Kittypet Bowls by Right-Clicking on them.
 
 A Kittypet Bowl can be refilled with any meat to fill it with food, and with either a Water Bucket or Water Bottles to fill it with water.
+
+## Moonstone
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/14fc94d63656fd801b7650fafa2ce330417ed615/assets/moonstone.png)
+
+The Moonstone is a craftable block that pretends to be the immersive replacement for vanilla Enchanting Tables. Surrounding a Moonstone with Glowrocks will produce the same effect as surrounding an Enchanting Table with Bookshelft.
+
+## Stickfire
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/14fc94d63656fd801b7650fafa2ce330417ed615/assets/stickfire.png)
+
+The Stickfire is a craftable block intended to be the immersive replacement for vanilla furnaces.
+
+## Glowrocks
+![](https://github.com/Snowo69/WarriorCatsEvents/blob/14fc94d63656fd801b7650fafa2ce330417ed615/assets/glowrocks.png)
+
+Glowrocks are decorative blocks that can be obtained from caves. These can be tinted of different colors, and can be placed on ground or on walls.
