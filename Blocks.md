@@ -59,7 +59,7 @@ A Kittypet Bowl can be refilled with any meat to fill it with food, and with eit
 ## Moonstone
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/14fc94d63656fd801b7650fafa2ce330417ed615/assets/moonstone.png)
 
-The Moonstone is a craftable block that pretends to be the immersive replacement for vanilla Enchanting Tables. Surrounding a Moonstone with Glowrocks will produce the same effect as surrounding an Enchanting Table with Bookshelft.
+The Moonstone is a craftable block that pretends to be the immersive replacement for vanilla Enchanting Tables. Surrounding a Moonstone with Glowrocks will produce the same effect as surrounding an Enchanting Table with Bookshelfs.
 
 ## Stickfire
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/14fc94d63656fd801b7650fafa2ce330417ed615/assets/stickfire.png)
