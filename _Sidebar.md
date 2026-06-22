@@ -13,6 +13,7 @@
 - [Pigeon](https://github.com/Snowo69/WarriorCatsEvents/wiki/Animals#pigeon)
 - [Badger](https://github.com/Snowo69/WarriorCatsEvents/wiki/Animals#badger)
 - [Golden Eagle](https://github.com/Snowo69/WarriorCatsEvents/wiki/Animals#golden-eagle)
+- [Lizard](https://github.com/Snowo69/WarriorCatsEvents/wiki/Animals#lizard)
 
 ## Systems
 
