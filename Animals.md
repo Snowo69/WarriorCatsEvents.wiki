@@ -64,7 +64,7 @@ Tamed lizards can be bred using spider eyes, and will lay eggs in a dark spot on
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_eggs.png)
 
-Tamed lizards are also extremely helpful, since they can dig up valuable items for you.
+Tamed lizards are also extremely helpful, since they can occassionally dig up valuable items for you.
 
 ![](https://github.com/Snowo69/WarriorCatsEvents/blob/36fa1122d4adac39e0b87d0525050d8fc223b648/assets/lizard_dig.png)
 
