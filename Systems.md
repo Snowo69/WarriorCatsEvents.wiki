@@ -134,16 +134,6 @@ Additionally, you can make your character have different poses to better match t
 
 ![poses](https://github.com/Snowo69/WarriorCatsEvents/blob/d7ef69a2e9ea413073f3a475f317b72e3a3f43c5/assets/poses.png)
 
-## Crafting Rock
-The crafting rock not only works as a vanilla crafting table, but is also the key block for preparing certain recipes.
-To put ingredients on a Crafting Rock, Shift + Right-Click on the rock with the item in your hand. To prepare the recipe, do the same but with your claws, and your recipe will mix and created.
-
-![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/crafting_rock.png)
-
-![](https://github.com/Snowo69/WarriorCatsEvents/blob/450f1f1ad1ea0c87cead00e1a3d2ee9361c3a175/assets/crafting_rock_prepare.png)
-
-All the recipes available you can find them in the Warrior's Guide.
-
 ## Territory and patrols
 Territories are only claimable when you have already registered a clan through `/wce clan register`. You can claim and unclaim territory through the Manage clan screen for a cost of XP, accessed through `/wce clan manage` 
 
